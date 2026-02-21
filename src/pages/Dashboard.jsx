@@ -25,15 +25,15 @@ export default function Dashboard() {
         <div className="content">
           <div className="card-grid">
             <div className="card">
-              <h3>Total Projects</h3>
+              <h3>AL Total Projects</h3>
               <p>{projects.length}</p>
             </div>
             <div className="card">
-              <h3>Total Tasks</h3>
+              <h3>ALL Total Tasks</h3>
               <p>{tasks.length}</p>
             </div>
             <div className="card">
-              <h3>Completed Tasks</h3>
+              <h3>ALL Completed Tasks</h3>
               <p>{completed}</p>
             </div>
           </div>
